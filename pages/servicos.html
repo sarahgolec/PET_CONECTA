@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Conheça os serviços do PetConecta e encontre cuidados para seu animal de estimação."
+    >
+
+    <title>Serviços | PetConecta</title>
+
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg?v=2">
+    <link rel="shortcut icon" type="image/svg+xml" href="../favicon.svg?v=2">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="../style.css">
+
+    <script defer src="../script.js"></script>
+</head>
+
+<body data-page="servicos">
+
+    <div id="site-header"></div>
+
+    <main id="conteudo" class="page-main">
+
+        <div class="container">
+
+            <!-- Título da página -->
+            <a class="page-back" href="../index.html" aria-label="Voltar para a página inicial"><span aria-hidden="true">←</span> Voltar</a>
+
+            <div class="page-heading">
+
+                <span class="eyebrow">
+                    Catálogo PetConecta
+                </span>
+
+                <h1>Nossos serviços</h1>
+
+                <p>
+                    Encontre o cuidado ideal para seu pet com profissionais selecionados.
+                </p>
+
+            </div>
+
+            <!-- Barra de pesquisa e filtros -->
+            <div class="toolbar">
+
+                <input
+                    id="busca-servico"
+                    class="search-input"
+                    type="search"
+                    placeholder="Buscar serviço, profissional ou especialidade..."
+                    aria-label="Buscar serviços"
+                >
+
+                <select
+                    id="filtro-categoria"
+                    class="search-input"
+                    aria-label="Filtrar categoria"
+                >
+                    <option value="todos">Todas as categorias</option>
+                    <option value="higiene">Banho e tosa</option>
+                    <option value="saude">Veterinário</option>
+                    <option value="estadia">Hospedagem</option>
+                </select>
+
+            </div>
+
+            <p
+                class="muted"
+                id="resultado-contagem"
+                aria-live="polite"
+            >
+                6 opções encontradas
+            </p>
+
+            <!-- Lista de serviços -->
+            <div
+                class="cards-grid"
+                id="cards-servicos"
+            >
+
+                <article class="service-card" id="banho" data-category="higiene">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=700&h=480&fit=crop"
+                        alt="Cachorro durante banho"
+                    >
+
+                    <div class="card-body">
+
+                        <span class="tag">Higiene e bem-estar</span>
+
+                        <h2>Banho e Tosa Premium</h2>
+
+                        <p class="muted">
+                            Higienização, secagem e finalização cuidadosa.
+                        </p>
+
+                        <div class="price">
+                            A partir de R$ 80,00
+                        </div>
+
+                        <button class="btn btn-quiet" type="button" data-add-cart="Banho e Tosa Premium">Adicionar ao carrinho</button>
+                        <a class="btn btn-primary" href="detalhes-servico.html?servico=banho-premium">
+                            Ver detalhes ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="service-card" id="vet" data-category="saude">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?w=700&h=480&fit=crop"
+                        alt="Veterinária examinando cachorro"
+                    >
+
+                    <div class="card-body">
+
+                        <span class="tag">Saúde</span>
+
+                        <h2>Consulta veterinária</h2>
+
+                        <p class="muted">
+                            Acompanhamento preventivo e avaliação clínica.
+                        </p>
+
+                        <div class="price">
+                            A partir de R$ 120,00
+                        </div>
+
+                        <button class="btn btn-quiet" type="button" data-add-cart="Consulta veterinária">Adicionar ao carrinho</button>
+                        <a class="btn btn-primary" href="detalhes-servico.html?servico=consulta-veterinaria">
+                            Ver detalhes ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="service-card" id="hospedagem" data-category="estadia">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?w=700&h=480&fit=crop"
+                        alt="Cão relaxando em hospedagem"
+                    >
+
+                    <div class="card-body">
+
+                        <span class="tag">Hospedagem</span>
+
+                        <h2>Hospedagem acolhedora</h2>
+
+                        <p class="muted">
+                            Um ambiente preparado para uma estadia tranquila.
+                        </p>
+
+                        <div class="price">
+                            A partir de R$ 95,00
+                        </div>
+
+                        <button class="btn btn-quiet" type="button" data-add-cart="Hospedagem acolhedora">Adicionar ao carrinho</button>
+                        <a class="btn btn-primary" href="detalhes-servico.html?servico=hospedagem">
+                            Ver detalhes ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="service-card" data-category="higiene">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=700&h=480&fit=crop"
+                        alt="Cão sendo cuidado"
+                    >
+
+                    <div class="card-body">
+
+                        <span class="tag">Higiene e bem-estar</span>
+
+                        <h2>Banho essencial</h2>
+
+                        <p class="muted">
+                            Cuidado gentil para a rotina do seu pet.
+                        </p>
+
+                        <div class="price">
+                            A partir de R$ 55,00
+                        </div>
+
+                        <button class="btn btn-quiet" type="button" data-add-cart="Banho essencial">Adicionar ao carrinho</button>
+                        <a class="btn btn-primary" href="detalhes-servico.html?servico=banho-essencial">
+                            Ver detalhes ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="service-card" data-category="saude">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?w=700&h=480&fit=crop"
+                        alt="Gato em consulta veterinária"
+                    >
+
+                    <div class="card-body">
+
+                        <span class="tag">Saúde</span>
+
+                        <h2>Consulta para felinos</h2>
+
+                        <p class="muted">
+                            Atendimento pensado para o conforto dos gatos.
+                        </p>
+
+                        <div class="price">
+                            A partir de R$ 130,00
+                        </div>
+
+                        <button class="btn btn-quiet" type="button" data-add-cart="Consulta para felinos">Adicionar ao carrinho</button>
+                        <a class="btn btn-primary" href="detalhes-servico.html?servico=consulta-felinos">
+                            Ver detalhes ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="service-card" data-category="estadia">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1551717743-49959800b1f6?w=700&h=480&fit=crop"
+                        alt="Cachorro em área externa"
+                    >
+
+                    <div class="card-body">
+
+                        <span class="tag">Hospedagem</span>
+
+                        <h2>Day care</h2>
+
+                        <p class="muted">
+                            Atividades e companhia durante o dia.
+                        </p>
+
+                        <div class="price">
+                            A partir de R$ 70,00
+                        </div>
+
+                        <button class="btn btn-quiet" type="button" data-add-cart="Day care">Adicionar ao carrinho</button>
+                        <a class="btn btn-primary" href="detalhes-servico.html?servico=day-care">
+                            Ver detalhes ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- Mensagem quando não houver resultados -->
+            <div
+                id="sem-resultados"
+                class="empty-state"
+                role="status"
+                aria-live="polite"
+                hidden
+            >
+                Nenhum serviço encontrado.
+                Experimente outro termo ou categoria.
+            </div>
+
+        </div>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+</body>
+</html>

@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Gerencie seus dados pessoais e atualize suas informações no PetConecta."
+    >
+
+    <title>Meu perfil | PetConecta</title>
+
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg?v=2">
+    <link rel="shortcut icon" type="image/svg+xml" href="../favicon.svg?v=2">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="../style.css">
+
+    <script defer src="../script.js"></script>
+</head>
+
+<body data-page="perfil">
+
+    <div id="site-header"></div>
+
+    <main id="conteudo" class="page-main">
+
+        <div class="container">
+
+            <div class="page-heading">
+
+                <span class="eyebrow">Sua conta</span>
+
+                <h1>Meu perfil</h1>
+
+                <p>
+                    Gerencie seus dados e mantenha suas informações atualizadas.
+                </p>
+
+            </div>
+
+            <div class="profile-layout">
+
+                <!-- Menu lateral -->
+                <aside class="profile-side">
+
+                    <strong>Minha conta</strong>
+
+                    <a href="perfil.html" aria-current="page">
+                        <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg> Meu perfil
+                    </a>
+
+                    <a href="perfil-pet.html">
+                        <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Meus pets
+                    </a>
+
+                    <a href="meus-agendamentos.html">
+                        <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Meus agendamentos
+                    </a>
+
+                    <a href="seguranca.html">
+                        <svg class="inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 21 12 12 21 3 12 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg> Segurança
+                    </a>
+
+                </aside>
+
+                <!-- Informações pessoais -->
+                <section
+                    class="panel profile-content"
+                    aria-label="Dados pessoais"
+                >
+
+                    <div
+                        style="display: flex; align-items: center; gap: 18px; margin-bottom: 24px;"
+                    >
+
+                        <img
+                            id="preview-perfil"
+                            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=160&h=160&fit=crop&crop=faces"
+                            alt="Foto do perfil"
+                            style="width: 82px; height: 82px; object-fit: cover; border-radius: 50%;"
+                        >
+
+                        <div>
+
+                            <h2
+                                id="perfil-nome"
+                                style="font-size: 19px; margin: 0;"
+                            >
+                                Amanda Silva
+                            </h2>
+
+                            <p class="muted">
+                                Tutora PetConecta
+                            </p>
+
+                            <label
+                                class="text-link"
+                                for="foto-perfil"
+                                style="cursor: pointer;"
+                            >
+                                Enviar nova foto
+                            </label>
+
+                            <input
+                                id="foto-perfil"
+                                type="file"
+                                accept="image/*"
+                                capture="user"
+                                hidden
+                                aria-label="Selecionar uma nova foto de perfil"
+                            >
+
+                        </div>
+
+                    </div>
+
+                    <form id="form-perfil">
+
+                        <div class="form-grid">
+
+                            <div class="field">
+
+                                <label for="perfil-nome-input">
+                                    Nome completo
+                                </label>
+
+                                <input
+                                    id="perfil-nome-input"
+                                    name="nome"
+                                    type="text"
+                                    autocomplete="name"
+                                    required
+                                >
+
+                            </div>
+
+                            <div class="field">
+
+                                <label for="perfil-telefone">
+                                    Telefone
+                                </label>
+
+                                <input
+                                    id="perfil-telefone"
+                                    name="telefone"
+                                    type="tel"
+                                    autocomplete="tel"
+                                >
+
+                            </div>
+
+                            <div class="field">
+
+                                <label for="perfil-email">
+                                    E-mail
+                                </label>
+
+                                <input
+                                    id="perfil-email"
+                                    name="email"
+                                    type="email"
+                                    autocomplete="email"
+                                    required
+                                >
+
+                            </div>
+
+                            <div class="field">
+
+                                <label for="perfil-endereco">
+                                    Endereço
+                                </label>
+
+                                <input
+                                    id="perfil-endereco"
+                                    name="endereco"
+                                    type="text"
+                                    autocomplete="street-address"
+                                    placeholder="Rua, número, cidade"
+                                >
+
+                            </div>
+
+                        </div>
+
+                        <div class="form-actions">
+
+                            <button
+                                type="submit"
+                                class="btn btn-primary"
+                            >
+                                Salvar alterações
+                            </button>
+
+                            <button
+                                type="reset"
+                                class="btn btn-quiet"
+                            >
+                                Cancelar
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                    <section class="danger-zone" aria-labelledby="delete-account-title">
+                        <div>
+                            <h3 id="delete-account-title">Excluir minha conta</h3>
+                            <p>Essa ação apaga os dados desta conta salvos neste navegador, incluindo perfil, pet, agendamentos, carrinho e histórico de compras.</p>
+                        </div>
+                        <button type="button" class="btn btn-danger" id="delete-account">Excluir perfil</button>
+                    </section>
+
+                    <div class="notice" role="note">
+
+                        Suas alterações ficam salvas no armazenamento
+                        local deste navegador. Para uso real, conecte
+                        uma API segura.
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+</body>
+</html>

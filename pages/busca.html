@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Encontre profissionais especializados em cuidados para seu pet no PetConecta.">
+
+    <title>Encontrar profissionais | PetConecta</title>
+
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg?v=2">
+    <link rel="shortcut icon" type="image/svg+xml" href="../favicon.svg?v=2">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+
+    <script defer src="../script.js"></script>
+</head>
+
+<body data-page="busca">
+
+    <div id="site-header"></div>
+
+    <main id="conteudo" class="page-main">
+
+        <div class="container">
+
+            <div class="page-heading">
+
+                <span class="eyebrow">Encontre quem cuida</span>
+
+                <h1>Profissionais perto de você</h1>
+
+                <p>
+                    Pesquise por especialidade, serviço
+                    ou nome do profissional.
+                </p>
+
+            </div>
+
+            <!-- PESQUISA E FILTROS -->
+
+            <div class="toolbar">
+
+                <input
+                    id="busca-servico"
+                    class="search-input"
+                    type="search"
+                    placeholder="Ex.: banho e tosa, veterinário..."
+                    aria-label="Buscar profissional por nome ou especialidade"
+                >
+
+                <select
+                    id="filtro-categoria"
+                    class="search-input"
+                    aria-label="Filtrar por especialidade"
+                >
+
+                    <option value="todos">Todas as especialidades</option>
+                    <option value="higiene">Banho e tosa</option>
+                    <option value="saude">Veterinário</option>
+                    <option value="estadia">Hospedagem</option>
+
+                </select>
+
+            </div>
+
+            <!-- RESULTADOS -->
+
+            <p
+                id="resultado-contagem"
+                class="muted"
+                aria-live="polite"
+            >
+                3 profissionais encontrados
+            </p>
+
+            <div class="cards-grid">
+
+                <!-- PROFISSIONAL 1 -->
+
+                <article class="professional-card" data-category="higiene">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=700&h=450&fit=crop"
+                        alt="Cachorro recebendo banho e cuidados de higiene"
+                        loading="lazy"
+                    >
+
+                    <div class="card-body">
+
+                        <span class="tag">Perfil verificado</span>
+
+                        <h2>Pet Care Centro</h2>
+
+                        <p class="muted">
+                            Banho e tosa · Centro
+                        </p>
+
+                        <div class="price">
+                            Avaliação 4,9 · A partir de R$ 80
+                        </div>
+
+                        <a class="btn btn-primary" href="profissional.html">
+                            Ver perfil
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- PROFISSIONAL 2 -->
+
+                <article class="professional-card" data-category="saude">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?w=700&h=450&fit=crop"
+                        alt="Veterinária cuidando de um cachorro"
+                        loading="lazy"
+                    >
+
+                    <div class="card-body">
+
+                        <span class="tag">Perfil verificado</span>
+
+                        <h2>Clínica Vida Animal</h2>
+
+                        <p class="muted">
+                            Veterinário · Centro
+                        </p>
+
+                        <div class="price">
+                            Avaliação 4,8 · A partir de R$ 120
+                        </div>
+
+                        <a class="btn btn-primary" href="profissional.html">
+                            Ver perfil
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- PROFISSIONAL 3 -->
+
+                <article class="professional-card" data-category="estadia">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?w=700&h=450&fit=crop"
+                        alt="Cachorro descansando em um espaço de hospedagem pet"
+                        loading="lazy"
+                    >
+
+                    <div class="card-body">
+
+                        <span class="tag">Perfil verificado</span>
+
+                        <h2>Lar Pet Hospedagem</h2>
+
+                        <p class="muted">
+                            Hospedagem · Região central
+                        </p>
+
+                        <div class="price">
+                            Avaliação 4,9 · A partir de R$ 95
+                        </div>
+
+                        <a class="btn btn-primary" href="profissional.html">
+                            Ver perfil
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- MENSAGEM SEM RESULTADOS -->
+
+            <div
+                id="sem-resultados"
+                class="empty-state"
+                role="status"
+                hidden
+            >
+                Nenhum profissional encontrado.
+                Tente pesquisar por outro nome ou especialidade.
+            </div>
+
+        </div>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+</body>
+</html>

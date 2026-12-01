@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Agende serviços e cuidados para seu pet no PetConecta.">
+
+    <title>Agendamento | PetConecta</title>
+
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg?v=2">
+    <link rel="shortcut icon" type="image/svg+xml" href="../favicon.svg?v=2">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+
+    <script defer src="../script.js"></script>
+</head>
+
+<body data-page="agendamento">
+
+    <div id="site-header"></div>
+
+    <main id="conteudo" class="page-main">
+
+        <div class="container">
+
+            <div class="page-heading">
+                <span class="eyebrow">Vamos marcar?</span>
+
+                <h1>Agende um cuidado</h1>
+
+                <p>
+                    Escolha o serviço, a data e o horário
+                    que funcionam melhor para vocês.
+                </p>
+            </div>
+
+            <div class="profile-layout" style="grid-template-columns: 1fr 1fr;">
+
+                <!-- ETAPA DE AGENDAMENTO -->
+
+                <section class="panel">
+
+                    <form id="form-agendamento">
+
+                        <h2>1. Escolha o serviço</h2>
+
+                        <div class="field">
+                            <label for="servico">Serviço</label>
+
+                            <select id="servico" name="servico" required>
+                                <option value="Banho e Tosa Premium">
+                                    Banho e Tosa Premium
+                                </option>
+
+                                <option value="Consulta veterinária">
+                                    Consulta veterinária
+                                </option>
+
+                                <option value="Hospedagem acolhedora">
+                                    Hospedagem acolhedora
+                                </option>
+
+                                <option value="Banho essencial">
+                                    Banho essencial
+                                </option>
+
+                                <option value="Consulta para felinos">
+                                    Consulta para felinos
+                                </option>
+
+                                <option value="Day care">
+                                    Day care
+                                </option>
+                            </select>
+                        </div>
+
+                        <div class="field" style="margin-top: 14px;">
+                            <label for="pet">Nome do pet</label>
+
+                            <input
+                                type="text"
+                                id="pet"
+                                name="pet"
+                                placeholder="Nome do seu pet"
+                                value="Thor"
+                                required
+                            >
+                        </div>
+
+                        <!-- DATA -->
+
+                        <h2 style="margin-top: 28px;">
+                            2. Escolha uma data
+                        </h2>
+
+                        <p class="muted">
+                            Escolha uma das datas disponíveis.
+                        </p>
+
+                        <div class="calendar" aria-label="Datas disponíveis">
+                        </div>
+
+                        <!-- HORÁRIOS -->
+
+                        <h2 style="margin-top: 28px;">
+                            3. Horários disponíveis
+                        </h2>
+
+                        <div class="time-grid" aria-label="Horários disponíveis">
+
+                            <button type="button" data-time="08:00">08:00</button>
+                            <button type="button" data-time="09:00">09:00</button>
+                            <button type="button" data-time="10:00">10:00</button>
+                            <button type="button" data-time="11:00">11:00</button>
+                            <button type="button" data-time="13:00">13:00</button>
+                            <button type="button" data-time="14:00">14:00</button>
+                            <button type="button" data-time="15:00">15:00</button>
+                            <button type="button" data-time="16:00">16:00</button>
+
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary"
+                            style="width: 100%; margin-top: 24px;"
+                        >
+                            Confirmar agendamento
+                        </button>
+
+                    </form>
+
+                </section>
+
+                <!-- RESUMO -->
+
+                <aside class="panel">
+
+                    <span class="eyebrow">Resumo</span>
+
+                    <h2>
+                        Seu próximo cuidado começa aqui.
+                    </h2>
+
+                    <img
+                        id="agendamento-service-image"
+                        src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=700&h=480&fit=crop"
+                        alt="Cachorro recebendo cuidados durante o banho"
+                        style="width: 100%; height: 210px; object-fit: cover; border-radius: 13px; margin: 18px 0;"
+                    >
+
+                    <p class="muted">
+                        Ao confirmar, o agendamento será salvo
+                        neste navegador e ficará disponível na
+                        área "Meus agendamentos".
+                    </p>
+
+                    <div class="notice">
+                        O protótipo utiliza horários demonstrativos.
+                        Não existe conexão com uma agenda real
+                        de profissionais.
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+</body>
+</html>
